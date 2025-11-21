@@ -1,0 +1,46 @@
+# -----------------------------
+# GLOBAL IGNORE
+# -----------------------------
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# REACT / NODE IGNORE
+# -----------------------------
+frontend-react/node_modules/
+frontend-react/build/
+frontend-react/.env
+frontend-react/.env.local
+frontend-react/.eslintcache
+frontend-react/npm-debug.log*
+frontend-react/yarn-debug.log*
+frontend-react/yarn-error.log*
+
+# -----------------------------
+# DOTNET / C# IGNORE
+# -----------------------------
+backend-api/bin/
+backend-api/obj/
+backend-api/.vs/
+backend-api/Properties/launchSettings.json
+
+# Ignore appsettings except main one
+backend-api/appsettings.Development.json
+backend-api/appsettings.Local.json
+backend-api/appsettings.*.json
+
+# -----------------------------
+# IDE IGNORE
+# -----------------------------
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
+*.dbmdl
